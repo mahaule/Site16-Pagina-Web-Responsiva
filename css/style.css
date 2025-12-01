@@ -1,0 +1,46 @@
+:root{
+    --cor1: #8D7B68;
+    --cor2: #A4907C;
+    --cor3: #C8B6A6;
+    --cor4: #eee9e2fe;
+    --cor5: #fff;
+    --cor6: #000;
+    --cor7: #220901;
+
+}
+.header{
+
+    /* border: 1px solid red; */
+    height: 40vh;
+    background-color: var(--cor6);
+    font-size: 5rem;
+    text-decoration: italic;
+    font-weight: bold;
+    font-style: oblique;
+    font-variant: small-caps;
+
+}
+
+.text{
+
+    font-size: 4rem;
+    color: black;
+    text-decoration: italic;
+    font-weight: bold;
+    font-style: oblique;
+    font-variant: small-caps;
+}
+
+
+.nav-bg{
+    background-color: var(--cor6);
+}
+
+.nav_border{
+    border-bottom: 1px solid #f1ece6;
+}
+
+.header_text{
+
+    padding-left: 170px;
+}
